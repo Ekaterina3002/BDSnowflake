@@ -1,0 +1,8 @@
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+.venv/
+.env
+*.log
+compose.test.yml
